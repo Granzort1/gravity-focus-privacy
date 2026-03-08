@@ -33,6 +33,7 @@
             padding-bottom: 8px;
             border-bottom: 2px solid #6C5CE7;
         }
+        h3 { color: #555; font-size: 16px; margin-top: 20px; margin-bottom: 10px; }
         p, li { color: #555; margin-bottom: 10px; }
         ul { padding-left: 20px; margin-bottom: 15px; }
         table { width: 100%; border-collapse: collapse; margin: 15px 0; }
@@ -46,95 +47,205 @@
 <body>
     <div class="container">
         <h1>Gravity Focus Privacy Policy</h1>
-        <p class="update-date">Effective Date: December 24, 2024</p>
+        <p class="update-date">Effective Date: March 8, 2026</p>
         <p class="lang-switch"><a href="index.html">한국어 버전</a></p>
 
-        <p>Gravity Focus ("App") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information.</p>
+        <p>Gravity Focus ("App") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, store, and safeguard your information in accordance with applicable privacy laws including the Korean Personal Information Protection Act (PIPA), the EU General Data Protection Regulation (GDPR), and the Japan Act on the Protection of Personal Information (APPI).</p>
 
         <h2>1. Information We Collect</h2>
 
         <h3>1.1 Information You Provide</h3>
+        <table>
+            <tr><th>Data</th><th>Purpose</th></tr>
+            <tr><td>Email address</td><td>Account identification, login, customer support</td></tr>
+            <tr><td>Google account info (name, profile photo)</td><td>Social login, user identification</td></tr>
+            <tr><td>Nickname, bio</td><td>Profile settings, user identification</td></tr>
+        </table>
+
+        <h3>1.2 Information Generated During Service Use</h3>
         <ul>
-            <li>Email address (via Google Sign-In)</li>
-            <li>Google account profile information (name, profile photo)</li>
-            <li>Tasks, routines, schedules, and focus session data you create</li>
+            <li>To-do lists, routines, and schedule data</li>
+            <li>Pomodoro/focus session records (start/end time, duration, completion status)</li>
+            <li>Journal entries (up to 1,500 characters) and mood records (5-level scale)</li>
+            <li>Routine checklist items and attached drawings</li>
+            <li>Usage statistics (streaks, completion counts, points)</li>
             <li>App settings and preferences</li>
+            <li>Subscription status and payment information (payments processed by Google Play)</li>
         </ul>
 
-        <h3>1.2 Automatically Collected Information</h3>
+        <h3>1.3 Automatically Collected Information</h3>
         <ul>
-            <li>Device information (model, operating system)</li>
+            <li>Device identifier (anonymous UUID, not advertising ID)</li>
+            <li>Device information (OS name, OS version)</li>
             <li>App version</li>
-            <li>Usage statistics (via Firebase Analytics)</li>
-            <li>Crash logs and error reports (via Firebase Crashlytics)</li>
-            <li>Advertising identifier (for personalized ads)</li>
+            <li>App usage events and session data (Amplitude, with user consent)</li>
+            <li>Language settings</li>
+            <li>Error logs (Firebase Crashlytics, with user consent)</li>
         </ul>
 
         <h2>2. How We Use Your Information</h2>
         <ul>
-            <li><strong>Service Delivery:</strong> Provide task management, routines, focus sessions, and scheduling features</li>
-            <li><strong>Account Management:</strong> User authentication and data synchronization across devices</li>
-            <li><strong>Subscription Management:</strong> Verify and manage Pro subscription status</li>
-            <li><strong>Advertising:</strong> Display personalized ads to free users</li>
-            <li><strong>Improvement:</strong> Analyze usage patterns and fix errors</li>
-            <li><strong>Support:</strong> Respond to inquiries and provide customer support</li>
+            <li><strong>Service Delivery:</strong> Task management, routine management, focus sessions, schedule management, journal features</li>
+            <li><strong>Account Management:</strong> User authentication, login, cross-device data synchronization</li>
+            <li><strong>Subscription Management:</strong> Pro subscription status verification and management</li>
+            <li><strong>Service Improvement:</strong> Feature enhancement through usage pattern analysis</li>
+            <li><strong>Error Response:</strong> App error detection and stability improvement</li>
+            <li><strong>Customer Support:</strong> Responding to inquiries and handling complaints</li>
         </ul>
+
+        <h3>2.1 Legal Basis for Processing (GDPR)</h3>
+        <table>
+            <tr><th>Legal Basis</th><th>Processing Activities</th></tr>
+            <tr><td>Contract Performance</td><td>Core app features (task management, routines, focus sessions, journal, cloud sync)</td></tr>
+            <tr><td>Consent</td><td>Analytics data collection (Amplitude), crash reporting (Firebase Crashlytics)</td></tr>
+            <tr><td>Legitimate Interest</td><td>Security, service stability, fraud prevention</td></tr>
+            <tr><td>Legal Obligation</td><td>Retention of payment records as required by law</td></tr>
+        </table>
 
         <h2>3. Data Retention</h2>
         <div class="highlight">
-            <p>We retain your personal data only for as long as necessary to fulfill the purposes for which it was collected.</p>
-            <p><strong>Account Deletion:</strong> Upon request, all personal data is permanently deleted within 30 days.</p>
+            <p><strong>Principle:</strong> We retain your data only as long as necessary for the purposes described above.</p>
+            <p><strong>Account Deletion:</strong> All personal data is permanently deleted upon request (except where retention is required by law).</p>
         </div>
         <table>
             <tr><th>Data Type</th><th>Retention Period</th><th>Reason</th></tr>
-            <tr><td>Purchase/Subscription Records</td><td>5 years</td><td>Legal requirement</td></tr>
+            <tr><td>Subscription/payment records</td><td>5 years</td><td>Electronic Commerce Act (Korea)</td></tr>
         </table>
 
-        <h2>4. Third-Party Services</h2>
-        <p>We use the following third-party services to operate our App:</p>
-        <table>
-            <tr><th>Service Provider</th><th>Purpose</th><th>Data Shared</th></tr>
-            <tr><td>Google LLC (Firebase)</td><td>Authentication, Analytics, Crash Reporting</td><td>Email, usage data, crash logs</td></tr>
-            <tr><td>Google LLC (AdMob)</td><td>Advertising</td><td>Advertising ID, device info</td></tr>
-            <tr><td>Google LLC (Drive)</td><td>Cloud Backup (optional)</td><td>Your app data (encrypted)</td></tr>
-            <tr><td>RevenueCat Inc.</td><td>Subscription Management</td><td>User ID, subscription status</td></tr>
-        </table>
-
-        <h2>5. Your Rights</h2>
-        <p>You have the right to:</p>
+        <h2>4. Third-Party Sharing</h2>
+        <p>We do not share your personal information with third parties except in the following cases:</p>
         <ul>
-            <li>Access your personal data</li>
-            <li>Request correction of inaccurate data</li>
-            <li>Request deletion of your data</li>
-            <li>Withdraw consent at any time</li>
-            <li>Delete your account</li>
+            <li>With your prior consent</li>
+            <li>As required by law</li>
         </ul>
-        <p>To exercise your rights: Use the in-app settings or contact us at the email below.</p>
+
+        <h2>5. Data Processing Partners and International Data Transfers</h2>
+        <p>We use the following third-party services to operate the App. Your data is transferred to servers located in the United States:</p>
+        <table>
+            <tr><th>Service Provider</th><th>Purpose</th><th>Data Transferred</th><th>Country</th><th>Retention</th></tr>
+            <tr><td>Google LLC (Firebase)</td><td>Authentication, data storage, error reporting</td><td>Email, user data, error logs</td><td>United States</td><td>Duration of service use</td></tr>
+            <tr><td>Google LLC (Drive)</td><td>Backup to user's own Google Drive (optional)</td><td>Encrypted app data</td><td>United States</td><td>Duration of service use</td></tr>
+            <tr><td>Amplitude, Inc.</td><td>App usage analytics</td><td>Anonymous device ID, app usage events</td><td>United States</td><td>Duration of service use</td></tr>
+            <tr><td>RevenueCat, Inc.</td><td>Subscription management</td><td>App user ID, subscription status</td><td>United States</td><td>Duration of service use</td></tr>
+        </table>
+        <p>You may refuse international data transfer, but this may limit your use of the service.</p>
+        <p><strong>Safeguards for International Transfers:</strong> All data is transmitted via HTTPS encryption. Our service providers maintain appropriate data protection measures and comply with applicable data protection regulations.</p>
+
+        <h3>5.1 Amplitude Analytics</h3>
+        <p>We use Amplitude for service improvement:</p>
+        <ul>
+            <li><strong>Data Collected:</strong> Anonymous device identifier (UUID), app usage events (screen views, feature usage), session data, app/OS version, language settings</li>
+            <li><strong>Purpose:</strong> Usage pattern analysis, feature improvement, service quality enhancement</li>
+            <li><strong>Transmission:</strong> HTTPS encrypted transmission</li>
+            <li><strong>Consent:</strong> Activated upon acceptance of this Privacy Policy. You can disable collection in Settings.</li>
+            <li><strong>Details:</strong> <a href="https://amplitude.com/privacy" target="_blank">Amplitude Privacy Policy</a></li>
+        </ul>
+
+        <h3>5.2 RevenueCat Subscription Management</h3>
+        <p>We use RevenueCat for in-app subscription management:</p>
+        <ul>
+            <li><strong>Data Collected:</strong> Anonymized app user ID, subscription status, purchase history</li>
+            <li><strong>Purpose:</strong> Subscription validation, purchase restoration, subscription analytics</li>
+            <li><strong>Details:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></li>
+        </ul>
+
+        <h3>5.3 Firebase Crashlytics</h3>
+        <p>We use Firebase Crashlytics for stability improvement:</p>
+        <ul>
+            <li><strong>Data Collected:</strong> App crash logs, error stack traces, device information</li>
+            <li><strong>Purpose:</strong> Error detection and resolution, stability improvement</li>
+            <li><strong>Consent:</strong> Activated upon acceptance of this Privacy Policy. You can disable collection in Settings.</li>
+            <li><strong>Details:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+        </ul>
+
+        <h3>5.4 Google Drive Cloud Backup (User's Own Storage)</h3>
+        <p>When you enable cloud synchronization, your app data is backed up to <strong>your own Google Drive storage</strong>. Data is not transmitted to the app operator's servers.</p>
+        <ul>
+            <li><strong>Storage Location:</strong> Your own Google Drive account</li>
+            <li><strong>Data Stored:</strong> To-do lists, routines, schedules, focus records, journal entries, mood records, and other app data</li>
+            <li><strong>Security:</strong> All backup data is encrypted with AES-256 before upload</li>
+            <li><strong>Access Scope:</strong> The app only accesses files it created (drive.file scope)</li>
+        </ul>
+
+        <h2>6. Behavioral Information Collection</h2>
+        <p>The App collects the following behavioral information for service improvement:</p>
+        <table>
+            <tr><th>Item</th><th>Details</th></tr>
+            <tr><td>Data Collected</td><td>App usage events, screen views, feature usage patterns, session data</td></tr>
+            <tr><td>Collection Method</td><td>Automatic collection via Amplitude (with user consent)</td></tr>
+            <tr><td>Purpose</td><td>Service improvement and user experience optimization</td></tr>
+            <tr><td>Transmission</td><td>HTTPS encrypted transmission</td></tr>
+            <tr><td>How to Opt Out</td><td>Turn off "Analytics Data Collection" toggle in Settings (More menu)</td></tr>
+        </table>
+
+        <h2>7. Your Rights</h2>
+        <p>You have the following rights regarding your personal data:</p>
+        <ul>
+            <li>Request to access your personal data</li>
+            <li>Request to correct or delete your data</li>
+            <li>Request to stop processing your data</li>
+            <li>Account deletion</li>
+            <li><strong>Data Portability:</strong> You can export your data via cloud backup in encrypted JSON format</li>
+            <li><strong>Right to Object:</strong> You can object to analytics data processing via the settings toggle</li>
+        </ul>
+        <p><strong>How to exercise your rights:</strong> Use in-app settings or contact us at the email below.</p>
         <p>Account Deletion: <a href="delete_en.html">Account Deletion Guide</a></p>
 
-        <h2>6. Data Security</h2>
-        <p>We implement appropriate security measures to protect your personal data:</p>
+        <h3>7.1 How to Withdraw Consent</h3>
         <ul>
-            <li>Encrypted data transmission (HTTPS/TLS)</li>
-            <li>Secure cloud storage with access controls</li>
-            <li>Regular security reviews</li>
+            <li><strong>Analytics/error data collection:</strong> Go to Settings (More menu) → Turn off "Analytics Data Collection" toggle</li>
+            <li><strong>Full consent withdrawal:</strong> Delete your account in Settings, or contact us at skadldh@gmail.com</li>
+        </ul>
+        <p>Even after consent withdrawal, data required to be retained by law will be kept for the legally mandated period.</p>
+
+        <h3>7.2 EU Residents (GDPR)</h3>
+        <p>If you are an EU resident, you additionally have the right to:</p>
+        <ul>
+            <li>Lodge a complaint with your local data protection supervisory authority</li>
+            <li>Withdraw consent at any time (without affecting the lawfulness of processing based on consent before withdrawal)</li>
+            <li>Request restriction of processing</li>
         </ul>
 
-        <h2>7. Children's Privacy</h2>
-        <p>This App is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
+        <h2>8. Data Destruction</h2>
+        <p>When the retention period expires or the purpose of processing is achieved, personal data is destroyed without delay:</p>
+        <ul>
+            <li><strong>Electronic files:</strong> Permanently deleted using irreversible methods</li>
+            <li><strong>Other:</strong> Shredded or incinerated</li>
+        </ul>
 
-        <h2>8. International Data Transfers</h2>
-        <p>Your data may be transferred to and processed in countries other than your country of residence. We ensure appropriate safeguards are in place to protect your data.</p>
+        <h2>9. Data Security Measures</h2>
+        <ul>
+            <li>Encrypted data transmission (HTTPS/TLS)</li>
+            <li>Cloud backup data encrypted with AES-256</li>
+            <li>Access control through Firebase security rules</li>
+            <li>Minimization of personal data access privileges</li>
+        </ul>
 
-        <h2>9. Contact Us</h2>
+        <h2>10. Children's Privacy</h2>
+        <p>The App does not collect personal information from children under the age of 14. If a child under 14 wishes to use the service, parental or legal guardian consent is required.</p>
+
+        <h2>11. Data Controller Information</h2>
         <div class="contact">
-            <p><strong>Data Protection Contact</strong></p>
+            <p><strong>Business Information</strong></p>
+            <p>Company: ZeroGravity</p>
+            <p>Representative: Sanghoon Lim</p>
+            <p>Business Registration: 203-36-74814</p>
+            <p>Address: 904-11, 9F, 144 Wanjeong-ro, Seo-gu, Incheon, Republic of Korea</p>
+            <p><br><strong>Data Protection Officer</strong></p>
             <p>Email: skadldh@gmail.com</p>
-            <p><br>If you have any questions about this Privacy Policy or our data practices, please contact us.</p>
+            <p><br>If you have any questions about this Privacy Policy, please contact us at the email above.</p>
         </div>
 
-        <h2>10. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" above. You are advised to review this Privacy Policy periodically for any changes.</p>
+        <h2>12. Remedies for Rights Infringement</h2>
+        <p>If you need to report or consult about personal data infringement:</p>
+        <ul>
+            <li>Korea: Personal Information Infringement Report Center: <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a> / 118</li>
+            <li>Korea: Supreme Prosecutors' Office Cyber Investigation: <a href="https://www.spo.go.kr">www.spo.go.kr</a> / 1301</li>
+            <li>EU: Contact your local data protection supervisory authority</li>
+        </ul>
+
+        <h2>13. Changes to This Policy</h2>
+        <p>This Privacy Policy is effective from the date stated above. Any additions, deletions, or corrections will be announced through the App or this page at least 7 days before the changes take effect.</p>
     </div>
 </body>
 </html>
