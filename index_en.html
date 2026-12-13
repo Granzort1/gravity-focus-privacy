@@ -47,15 +47,15 @@
 <body>
     <div class="container">
         <h1>Gravity Focus Privacy Policy</h1>
-        <p class="update-date">Posted: September 30, 2026 · Effective Date: October 7, 2026</p>
+        <p class="update-date">Posted: December 13, 2026 · Effective Date: December 21, 2026</p>
         <p class="lang-switch"><a href="index.html">한국어 버전</a></p>
 
         <div class="highlight">
-            <p><strong>What's changing (effective October 7, 2026)</strong></p>
+            <p><strong>What's changing (effective December 21, 2026)</strong></p>
             <ul>
-                <li>New section on the optional phone calendar connection (Android) (1.4)</li>
-                <li>More specific description of usage analytics (Amplitude): includes your account ID (Firebase UID) when you are signed in (1.3, 5.1)</li>
-                <li>Added the provider that delivers in-app feedback (Discord) and completed the list of collected items, such as Brain Dump and reward records (1.2, 5)</li>
+                <li>New section on the optional "Shared to-dos" feature (lists shared with people you invite): list content is encrypted on your device before it is stored on our server, and we cannot read it (1.5)</li>
+                <li>What stays on the server unencrypted (members' account IDs, member count) and what is sent when you use "Report" (1.5, 5)</li>
+                <li>Retention and deletion for Shared to-dos, and what happens if the feature is discontinued (1.5, 3)</li>
             </ul>
         </div>
 
@@ -109,10 +109,24 @@
             <li><strong>How to stop:</strong> Tap "Disconnect" in the phone calendar settings of the Schedule tab, or turn off calendar access in your device settings</li>
         </ul>
 
+        <h3>1.5 Shared To-Dos (Optional)</h3>
+        <p>This applies only if you create a list or join one with an invite code in More → "Shared to-dos". The feature is provided through app updates on or after the effective date.</p>
+        <ul>
+            <li><strong>Content stored encrypted:</strong> The list name, to-do titles, completion status and dates, your display name in that list, your sharing settings, and (only if you turn them on) the time your focus session ends and the number of to-dos you finished today are encrypted on your device with AES-256 and then stored on our server (Cloud Firestore, Google Firebase). The keys exist only on members' devices, so the operator cannot read this content</li>
+            <li><strong>Stored on the server unencrypted:</strong> The account IDs (Firebase UIDs) of the list owner and members, the number of members and the member limit, random values that identify the list and its invite, the invite's expiry time, and the time of the last change. Email addresses and names are not stored</li>
+            <li><strong>Who can see it:</strong> Only members of the same list can see its content and your display name in that list</li>
+            <li><strong>Invites:</strong> An invite code can be used for 48 hours and only once. Invite data (the encrypted key, the list name, and the inviter's display name) is deleted automatically after it expires, usually within 24 hours</li>
+            <li><strong>Keys:</strong> Keys are stored on your device. If you turn on Google Drive backup (optional), they are included in your encrypted backup</li>
+            <li><strong>Focus status and progress sharing (optional, off by default):</strong> Shared only for the lists where you turn them on. What you are focusing on and the titles of your own to-dos are never sent</li>
+            <li><strong>Reports:</strong> If you use "Report" in the app, the report type, identifiers of the list, the account IDs of the reporter and the reported member, and the text you write are sent to the operator (via Discord). List content is not sent</li>
+            <li><strong>Leaving and deletion:</strong> When you leave a list, your membership, display name, and sharing settings are deleted from the server. When the owner deletes the list or deletes their account, the whole list is deleted. When you delete your account, you are removed from every list you joined. Records of to-dos you completed remain inside the encrypted list and appear to other members as "Former member"</li>
+            <li><strong>If the feature is discontinued:</strong> We will give at least 90 days' notice and then delete the lists stored on the server</li>
+        </ul>
         <h2>2. How We Use Your Information</h2>
         <ul>
             <li><strong>Service Delivery:</strong> Task management, routine management, focus sessions, schedule management, journal features</li>
             <li><strong>Phone Calendar (optional):</strong> Showing your device calendar events in the Schedule tab and importing the ones you choose</li>
+            <li><strong>Shared To-Dos (optional):</strong> Sharing lists with people you invite, verifying membership, and handling reports</li>
             <li><strong>Account Management:</strong> User authentication, login, cross-device data synchronization</li>
             <li><strong>Subscription Management:</strong> Pro subscription status verification and management</li>
             <li><strong>Service Improvement:</strong> Feature enhancement through usage pattern analysis</li>
@@ -137,6 +151,9 @@
         <table>
             <tr><th>Data Type</th><th>Retention Period</th><th>Reason</th></tr>
             <tr><td>Subscription/payment records</td><td>5 years</td><td>Electronic Commerce Act (Korea)</td></tr>
+            <tr><td>Shared to-do lists (encrypted content, members' account IDs)</td><td>Until the list is deleted, you leave it, or you delete your account</td><td>Purpose fulfilled</td></tr>
+            <tr><td>Shared to-do invite data</td><td>Deleted automatically after expiry (48 hours), usually within 24 hours</td><td>Purpose fulfilled</td></tr>
+            <tr><td>Shared to-do reports</td><td>Until the report has been handled</td><td>Purpose fulfilled</td></tr>
         </table>
 
         <h2>4. Third-Party Sharing</h2>
@@ -150,11 +167,11 @@
         <p>We use the following third-party services to operate the App. Your data is transferred to servers located in the United States:</p>
         <table>
             <tr><th>Service Provider</th><th>Purpose</th><th>Data Transferred</th><th>Country</th><th>Retention</th></tr>
-            <tr><td>Google LLC (Firebase)</td><td>Authentication, nickname and subscription status storage, error reporting, app integrity checks, relaying feedback</td><td>Email, account ID, nickname, subscription status, error logs</td><td>United States</td><td>Duration of service use</td></tr>
+            <tr><td>Google LLC (Firebase)</td><td>Authentication, nickname and subscription status storage, storing shared to-do lists (Cloud Firestore), error reporting, app integrity checks, relaying feedback and reports</td><td>Email, account ID, nickname, subscription status, error logs, encrypted shared to-do list content and members' account IDs</td><td>United States</td><td>Duration of service use</td></tr>
             <tr><td>Google LLC (Drive)</td><td>Backup to user's own Google Drive (optional)</td><td>Encrypted app data</td><td>United States</td><td>Duration of service use</td></tr>
             <tr><td>Amplitude, Inc.</td><td>App usage analytics</td><td>Device ID (random UUID), account ID (when signed in), app usage events</td><td>United States</td><td>Duration of service use</td></tr>
             <tr><td>RevenueCat, Inc.</td><td>Subscription management</td><td>App user ID, subscription status</td><td>United States</td><td>Duration of service use</td></tr>
-            <tr><td>Discord Inc.</td><td>Delivering and storing messages sent via in-app "Send Feedback"</td><td>Your message, platform, time sent</td><td>United States</td><td>Until the inquiry has been handled</td></tr>
+            <tr><td>Discord Inc.</td><td>Delivering and storing messages sent via in-app "Send Feedback" and "Report"</td><td>Your message, platform, time sent. For reports: report type, list identifiers, related account IDs, and the text you write</td><td>United States</td><td>Until the inquiry or report has been handled</td></tr>
         </table>
         <p>You may refuse international data transfer, but this may limit your use of the service.</p>
         <p><strong>Safeguards for International Transfers:</strong> All data is transmitted via HTTPS encryption. Our service providers maintain appropriate data protection measures and comply with applicable data protection regulations.</p>
@@ -193,6 +210,7 @@
             <li><strong>Storage Location:</strong> Your own Google Drive account</li>
             <li><strong>Data Stored:</strong> To-do lists, routines, schedules (including imported phone calendar events), focus records, journal entries, mood records, Brain Dump entries, and other app data</li>
             <li><strong>Security:</strong> All backup data is encrypted with AES-256 before upload</li>
+            <li><strong>Shared to-do keys:</strong> If you use Shared to-dos, the keys that open your lists are included in this encrypted backup</li>
             <li><strong>Access Scope:</strong> The app only accesses files it created (drive.file scope)</li>
         </ul>
 
@@ -224,6 +242,7 @@
         <ul>
             <li><strong>Analytics/error data collection:</strong> During initial setup (onboarding) or go to More → turn off "Send usage statistics"</li>
             <li><strong>Phone calendar connection:</strong> Tap "Disconnect" in the phone calendar settings of the Schedule tab, or turn off calendar access in your device settings</li>
+            <li><strong>Shared to-dos:</strong> Leave the list, or delete a list you created, in More → "Shared to-dos"</li>
             <li><strong>Full consent withdrawal:</strong> Delete your account in Settings, or contact us at skadldh@gmail.com</li>
         </ul>
         <p>Even after consent withdrawal, data required to be retained by law will be kept for the legally mandated period.</p>
@@ -247,6 +266,7 @@
         <ul>
             <li>Encrypted data transmission (HTTPS/TLS)</li>
             <li>Cloud backup data encrypted with AES-256</li>
+            <li>Shared to-do list content encrypted on your device (AES-256); keys are kept only on members' devices</li>
             <li>Access control through Firebase security rules</li>
             <li>Minimization of personal data access privileges</li>
         </ul>
