@@ -47,8 +47,16 @@
 <body>
     <div class="container">
         <h1>Gravity Focus Privacy Policy</h1>
-        <p class="update-date">Posted: December 13, 2026 · Effective Date: December 21, 2026</p>
+        <p class="update-date">Posted: December 19, 2026 · Effective Date: December 26, 2026 (the "Shared to-dos" changes posted on December 13 take effect on December 21, 2026)</p>
         <p class="lang-switch"><a href="index.html">한국어 버전</a></p>
+
+        <div class="highlight">
+            <p><strong>What's changing (effective December 26, 2026)</strong></p>
+            <ul>
+                <li>New section so that we can reply inside the app to feedback you send with "Quick Feedback": a random reply number that links our reply to your device, and storage of your feedback and our replies on our server (1.6, 2, 5)</li>
+                <li>How long feedback and replies are kept, and how to delete them yourself with "Delete conversation" (1.6, 3, 5, 7.1)</li>
+            </ul>
+        </div>
 
         <div class="highlight">
             <p><strong>What's changing (effective December 21, 2026)</strong></p>
@@ -110,7 +118,7 @@
         </ul>
 
         <h3>1.5 Shared To-Dos (Optional)</h3>
-        <p>This applies only if you create a list or join one with an invite code in More → "Shared to-dos". The feature is provided through app updates on or after the effective date.</p>
+        <p>This applies only if you create a list or join one with an invite code in More → "Shared to-dos". The feature is provided through app updates on or after December 21, 2026.</p>
         <ul>
             <li><strong>Content stored encrypted:</strong> The list name, to-do titles, completion status and dates, your display name in that list, your sharing settings, and (only if you turn them on) the time your focus session ends and the number of to-dos you finished today are encrypted on your device with AES-256 and then stored on our server (Cloud Firestore, Google Firebase). The keys exist only on members' devices, so the operator cannot read this content</li>
             <li><strong>Stored on the server unencrypted:</strong> The account IDs (Firebase UIDs) of the list owner and members, the number of members and the member limit, random values that identify the list and its invite, the invite's expiry time, and the time of the last change. Email addresses and names are not stored</li>
@@ -122,6 +130,18 @@
             <li><strong>Leaving and deletion:</strong> When you leave a list, your membership, display name, and sharing settings are deleted from the server. When the owner deletes the list or deletes their account, the whole list is deleted. When you delete your account, you are removed from every list you joined. Records of to-dos you completed remain inside the encrypted list and appear to other members as "Former member"</li>
             <li><strong>If the feature is discontinued:</strong> We will give at least 90 days' notice and then delete the lists stored on the server</li>
         </ul>
+
+        <h3>1.6 Feedback and Our Replies</h3>
+        <p>We process the following only when you send feedback with More → "Contact &amp; Feedback" → "Quick Feedback". The reply feature will be available in the latest version of the App on or after December 26, 2026.</p>
+        <ul>
+            <li><strong>What is sent:</strong> The feedback you write, platform, time sent, and a reply number</li>
+            <li><strong>Reply number:</strong> A random value the App creates on your device so that our reply reaches the device that sent the feedback. It is not linked to your account, name, email, or the device identifier used for usage statistics (1.3). The App checks for replies using only this number, without any account information</li>
+            <li><strong>Server storage:</strong> Your feedback and our replies are stored with the reply number on our server (Google Firebase Cloud Firestore) and are used only to deliver replies to that device</li>
+            <li><strong>Copy delivered to us:</strong> Your feedback and our replies are also delivered to our support channel (Discord) (5). Discord receives only a separate identifier created for each piece of feedback, never the reply number</li>
+            <li><strong>History on your device:</strong> The conversation is also saved on your device, so you can still read it in the App after it is deleted from the server. This history and the reply number are not included in the App's Google Drive backup (5.4) or in sync between devices</li>
+            <li><strong>How replies are used:</strong> We use replies only to answer the feedback you sent, never for advertising or promotion</li>
+            <li><strong>Deletion:</strong> Tapping "Delete conversation" on the conversation screen deletes it from your device, our server, and our support channel (Discord). Otherwise, it is deleted automatically from our server and support channel, usually within 24 hours after 90 days have passed since the last message; the history on your device remains. If you delete your account in the App, the conversation on that device is also deleted from your device, our server, and our support channel (Discord)</li>
+        </ul>
         <h2>2. How We Use Your Information</h2>
         <ul>
             <li><strong>Service Delivery:</strong> Task management, routine management, focus sessions, schedule management, journal features</li>
@@ -131,13 +151,13 @@
             <li><strong>Subscription Management:</strong> Pro subscription status verification and management</li>
             <li><strong>Service Improvement:</strong> Feature enhancement through usage pattern analysis</li>
             <li><strong>Error Response:</strong> App error detection and stability improvement</li>
-            <li><strong>Customer Support:</strong> Responding to inquiries, handling complaints, and collecting user feedback via in-app feedback feature</li>
+            <li><strong>Customer Support:</strong> Responding to inquiries, handling complaints, collecting user feedback via in-app feedback feature, and delivering our replies to the device that sent the feedback</li>
         </ul>
 
         <h3>2.1 Legal Basis for Processing (GDPR)</h3>
         <table>
             <tr><th>Legal Basis</th><th>Processing Activities</th></tr>
-            <tr><td>Contract Performance</td><td>Core app features (task management, routines, focus sessions, journal, cloud sync)</td></tr>
+            <tr><td>Contract Performance</td><td>Core app features (task management, routines, focus sessions, journal, cloud sync), replying to feedback you send</td></tr>
             <tr><td>Consent</td><td>Analytics data collection (Amplitude), crash reporting (Firebase Crashlytics), phone calendar access (optional)</td></tr>
             <tr><td>Legitimate Interest</td><td>Security, service stability, fraud prevention</td></tr>
             <tr><td>Legal Obligation</td><td>Retention of payment records as required by law</td></tr>
@@ -147,6 +167,7 @@
         <div class="highlight">
             <p><strong>Principle:</strong> We retain your data only as long as necessary for the purposes described above.</p>
             <p><strong>Account Deletion:</strong> All personal data is permanently deleted upon request (except where retention is required by law).</p>
+            <p><strong>Quick Feedback conversations:</strong> These are not linked to your account. The conversation on the device where you delete your account is deleted at that time; other conversations are deleted with "Delete conversation" or automatically after 90 days (1.6).</p>
         </div>
         <table>
             <tr><th>Data Type</th><th>Retention Period</th><th>Reason</th></tr>
@@ -154,6 +175,7 @@
             <tr><td>Shared to-do lists (encrypted content, members' account IDs)</td><td>Until the list is deleted, you leave it, or you delete your account</td><td>Purpose fulfilled</td></tr>
             <tr><td>Shared to-do invite data</td><td>Deleted automatically after expiry (48 hours), usually within 24 hours</td><td>Purpose fulfilled</td></tr>
             <tr><td>Shared to-do reports</td><td>Until the report has been handled</td><td>Purpose fulfilled</td></tr>
+            <tr><td>Quick Feedback messages and our replies (copies on our server and support channel), and the reply number (server)</td><td>Until you tap "Delete conversation"; otherwise deleted automatically, usually within 24 hours after 90 days have passed since the last message</td><td>Purpose fulfilled</td></tr>
         </table>
 
         <h2>4. Third-Party Sharing</h2>
@@ -167,11 +189,11 @@
         <p>We use the following third-party services to operate the App. Your data is transferred to servers located in the United States:</p>
         <table>
             <tr><th>Service Provider</th><th>Purpose</th><th>Data Transferred</th><th>Country</th><th>Retention</th></tr>
-            <tr><td>Google LLC (Firebase)</td><td>Authentication, nickname and subscription status storage, storing shared to-do lists (Cloud Firestore), error reporting, app integrity checks, relaying feedback and reports</td><td>Email, account ID, nickname, subscription status, error logs, encrypted shared to-do list content and members' account IDs</td><td>United States</td><td>Duration of service use</td></tr>
+            <tr><td>Google LLC (Firebase)</td><td>Authentication, nickname and subscription status storage, storing shared to-do lists (Cloud Firestore), error reporting, app integrity checks, relaying feedback and reports, storing feedback and replies and delivering replies (Cloud Firestore)</td><td>Email, account ID, nickname, subscription status, error logs, encrypted shared to-do list content and members' account IDs, feedback, replies, and the reply number</td><td>United States</td><td>Duration of service use (feedback and replies: see Section 3)</td></tr>
             <tr><td>Google LLC (Drive)</td><td>Backup to user's own Google Drive (optional)</td><td>Encrypted app data</td><td>United States</td><td>Duration of service use</td></tr>
             <tr><td>Amplitude, Inc.</td><td>App usage analytics</td><td>Device ID (random UUID), account ID (when signed in), app usage events</td><td>United States</td><td>Duration of service use</td></tr>
             <tr><td>RevenueCat, Inc.</td><td>Subscription management</td><td>App user ID, subscription status</td><td>United States</td><td>Duration of service use</td></tr>
-            <tr><td>Discord Inc.</td><td>Delivering and storing messages sent via in-app "Send Feedback" and "Report"</td><td>Your message, platform, time sent. For reports: report type, list identifiers, related account IDs, and the text you write</td><td>United States</td><td>Until the inquiry or report has been handled</td></tr>
+            <tr><td>Discord Inc.</td><td>Delivering and storing messages sent via in-app "Send Feedback" and "Report"</td><td>Your message, platform, time sent, an identifier created for each piece of feedback, and our replies. For reports: report type, list identifiers, related account IDs, and the text you write</td><td>United States</td><td>Until the inquiry or report has been handled (conversations through the reply feature: see Section 3)</td></tr>
         </table>
         <p>You may refuse international data transfer, but this may limit your use of the service.</p>
         <p><strong>Safeguards for International Transfers:</strong> All data is transmitted via HTTPS encryption. Our service providers maintain appropriate data protection measures and comply with applicable data protection regulations.</p>
@@ -243,6 +265,7 @@
             <li><strong>Analytics/error data collection:</strong> During initial setup (onboarding) or go to More → turn off "Send usage statistics"</li>
             <li><strong>Phone calendar connection:</strong> Tap "Disconnect" in the phone calendar settings of the Schedule tab, or turn off calendar access in your device settings</li>
             <li><strong>Shared to-dos:</strong> Leave the list, or delete a list you created, in More → "Shared to-dos"</li>
+            <li><strong>Feedback and reply history:</strong> Tap "Delete conversation" on the Quick Feedback conversation screen</li>
             <li><strong>Full consent withdrawal:</strong> Delete your account in Settings, or contact us at skadldh@gmail.com</li>
         </ul>
         <p>Even after consent withdrawal, data required to be retained by law will be kept for the legally mandated period.</p>
